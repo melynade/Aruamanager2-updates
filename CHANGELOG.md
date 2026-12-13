@@ -8,6 +8,80 @@ Written for players — what changed and what it means for you, not how it was b
 
 ---
 
+## 3.4.59
+
+**Theme Editor is now open to everyone**
+The Theme Editor tab is no longer limited to AruaAssistance holders. Turn it on from
+Options > Tab Visibility if you don't see it.
+
+**Five ready-made themes to start from**
+The Theme Editor comes with five starter looks - Default, Ember, Neon, Glass and Boxy -
+covering square, lightly rounded and rounded tabs. Pick one as a base to build your own, or
+"Add to game" to use it as-is. The base list now puts Default first and marks a starter the
+game doesn't have yet.
+
+**Overlays can snap together**
+Each floating overlay's title bar has a new magnet button, left of the ghost. Turn it on and
+dragging the overlay snaps its edges flush against your other overlays - top, bottom or side -
+so you can line them up into a tidy stack or row. Drag the top (or left-most) overlay of a
+snapped group and the whole group moves together. Each overlay remembers whether its magnet
+is on.
+
+**Tidier overlay title-bar buttons**
+The ghost and magnet buttons no longer show a stray box outline or a pale/yellow highlight
+when pressed - they now match your theme, with the ghost turning white and the magnet taking
+your accent colour when on.
+
+**Cleric: fixed a crash when two copies were open**
+Opening the Cleric overlay in two AruaManager windows at once could crash with a "file in
+use" error. It no longer does.
+
+---
+
+## 3.4.58
+
+**Spanish: the dropdowns read properly again**
+With Espanol selected, some dropdown boxes showed the English wording until you opened
+them - a size box reading "Medium" with "Mediano" only appearing in the list. The closed
+box and the list now agree, everywhere. The How to use guides are in Spanish too, and the
+Glass look redraws correctly when you change theme.
+
+**Parties: Minimal info**
+The Parties tab has a new **Minimal info** tickbox. Ticked, each member line shows just the
+account and character name and hides the install location, resolution, window position and
+monitor - handy when a party has several members and the lines wrap on a narrow window.
+Untick it to see everything again.
+
+---
+
+## 3.4.56
+
+**The app can now be shown in Spanish**
+Options has a new **Language** section. Pick **Espanol** and the buttons, labels, tabs and
+tooltips switch to Spanish; pick **English** to switch straight back. The Info tab shows a
+Spanish version of the guide too. It is there to help players who do not read English
+comfortably - the wording will not always be perfect, and game terms people actually say in
+English (Cleric, buff, Bonfire, zuly) are left alone on purpose. Nothing about how the app
+behaves changes with the language, and log files stay in English so problems can still be
+diagnosed.
+
+**Oro droptable: when each drop starts, not just how long until it**
+The Coming Up list now shows each drop's start time in **server time** and in **your own local
+time**, next to the countdown - the same three columns the event list has always had, so both
+tables read the same way. Which boss drops there comes first in the row.
+
+**Options is a little tidier**
+The theme picker and the **Create / edit a theme** button now sit on the same line instead of
+stacked, so the Appearance section takes up less room.
+
+**Smaller things**
+- Switching the language back to English now updates every tab, including ones you had not
+  opened yet
+- The **New Account**, **New Party** and **Import XML** buttons no longer show a stray
+  underscore before the text
+
+---
+
 ## 3.4.55
 
 **Coming from 3.4.26 or earlier? Switch to the installer once**
